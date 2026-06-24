@@ -216,3 +216,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project generated artifacts
+outputs/
+data/processed/
+data/manifests/
+*.tmp

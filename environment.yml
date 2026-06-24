@@ -1,0 +1,14 @@
+name: finger-distinction
+channels:
+  - pytorch
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - scikit-image
+  - matplotlib
+  - pillow
+  - pyyaml
+  - pytorch
+  - torchvision
